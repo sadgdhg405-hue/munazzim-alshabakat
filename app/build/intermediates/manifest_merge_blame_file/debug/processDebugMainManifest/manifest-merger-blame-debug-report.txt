@@ -1,0 +1,69 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.networkorganizer"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="23"
+9        android:targetSdkVersion="35" />
+10
+11    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+11-->/home/ubuntu/NetworkOrganizer/app/src/main/AndroidManifest.xml:3:5-81
+11-->/home/ubuntu/NetworkOrganizer/app/src/main/AndroidManifest.xml:3:22-78
+12    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+12-->/home/ubuntu/NetworkOrganizer/app/src/main/AndroidManifest.xml:4:5-79
+12-->/home/ubuntu/NetworkOrganizer/app/src/main/AndroidManifest.xml:4:22-76
+13    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+13-->/home/ubuntu/NetworkOrganizer/app/src/main/AndroidManifest.xml:5:5-77
+13-->/home/ubuntu/NetworkOrganizer/app/src/main/AndroidManifest.xml:5:22-74
+14    <uses-permission android:name="android.permission.READ_CONTACTS" />
+14-->/home/ubuntu/NetworkOrganizer/app/src/main/AndroidManifest.xml:6:5-72
+14-->/home/ubuntu/NetworkOrganizer/app/src/main/AndroidManifest.xml:6:22-69
+15
+16    <queries>
+16-->/home/ubuntu/NetworkOrganizer/app/src/main/AndroidManifest.xml:7:5-12:15
+17        <intent>
+17-->/home/ubuntu/NetworkOrganizer/app/src/main/AndroidManifest.xml:8:9-11:18
+18            <action android:name="android.intent.action.MAIN" />
+18-->/home/ubuntu/NetworkOrganizer/app/src/main/AndroidManifest.xml:9:13-65
+18-->/home/ubuntu/NetworkOrganizer/app/src/main/AndroidManifest.xml:9:21-62
+19
+20            <category android:name="android.intent.category.LAUNCHER" />
+20-->/home/ubuntu/NetworkOrganizer/app/src/main/AndroidManifest.xml:10:13-73
+20-->/home/ubuntu/NetworkOrganizer/app/src/main/AndroidManifest.xml:10:23-70
+21        </intent>
+22    </queries>
+23
+24    <application
+24-->/home/ubuntu/NetworkOrganizer/app/src/main/AndroidManifest.xml:13:5-26:19
+25        android:allowBackup="false"
+25-->/home/ubuntu/NetworkOrganizer/app/src/main/AndroidManifest.xml:14:9-36
+26        android:debuggable="true"
+27        android:extractNativeLibs="false"
+28        android:label="منظّم الشبكات"
+28-->/home/ubuntu/NetworkOrganizer/app/src/main/AndroidManifest.xml:15:9-38
+29        android:supportsRtl="true"
+29-->/home/ubuntu/NetworkOrganizer/app/src/main/AndroidManifest.xml:16:9-35
+30        android:theme="@android:style/Theme.Material.Light.NoActionBar" >
+30-->/home/ubuntu/NetworkOrganizer/app/src/main/AndroidManifest.xml:17:9-72
+31        <activity
+31-->/home/ubuntu/NetworkOrganizer/app/src/main/AndroidManifest.xml:18:9-25:20
+32            android:name="com.example.networkorganizer.MainActivity"
+32-->/home/ubuntu/NetworkOrganizer/app/src/main/AndroidManifest.xml:19:13-41
+33            android:exported="true" >
+33-->/home/ubuntu/NetworkOrganizer/app/src/main/AndroidManifest.xml:20:13-36
+34            <intent-filter>
+34-->/home/ubuntu/NetworkOrganizer/app/src/main/AndroidManifest.xml:21:13-24:29
+35                <action android:name="android.intent.action.MAIN" />
+35-->/home/ubuntu/NetworkOrganizer/app/src/main/AndroidManifest.xml:9:13-65
+35-->/home/ubuntu/NetworkOrganizer/app/src/main/AndroidManifest.xml:9:21-62
+36
+37                <category android:name="android.intent.category.LAUNCHER" />
+37-->/home/ubuntu/NetworkOrganizer/app/src/main/AndroidManifest.xml:10:13-73
+37-->/home/ubuntu/NetworkOrganizer/app/src/main/AndroidManifest.xml:10:23-70
+38            </intent-filter>
+39        </activity>
+40    </application>
+41
+42</manifest>
