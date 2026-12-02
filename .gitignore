@@ -1,9 +1,18 @@
+# Gradle and Android build outputs
 .gradle/
 build/
+**/build/
 local.properties
+.idea/
+*.iml
+.DS_Store
+
+# Project backups and temporary files
 *.backup
 *.before-link
 *.tmp
+
+# Database and Python files
 network.db
 network.db.backup
 __pycache__/

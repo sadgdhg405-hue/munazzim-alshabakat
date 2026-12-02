@@ -1,0 +1,10 @@
+بناء ملف APK وتثبيته على هاتف Android
+
+هذا الملف يحتوي على مشروع Android Studio وليس APK جاهزاً.
+أضف المجلد NetworkOrganizer إلى مستودع GitHub، ثم افتح تبويب Actions.
+شغّل سير العمل Build Android APK باستخدام Run workflow.
+بعد نجاح البناء افتح نتيجة التشغيل (workflow run) ونزّل Artifact باسم:
+NetworkOrganizer-debug-apk
+فك ضغط الملف الناتج، ثم افتح ملف APK على هاتف Android ووافق على التثبيت من هذا المصدر إذا طلب النظام ذلك.
+
+تنبيه: هذه نسخة Debug للتجربة وليست إصداراً منشوراً على Google Play.
