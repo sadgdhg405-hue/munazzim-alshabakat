@@ -1,0 +1,10 @@
+.gradle/
+build/
+local.properties
+*.backup
+*.before-link
+*.tmp
+network.db
+network.db.backup
+__pycache__/
+*.pyc
